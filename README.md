@@ -30,11 +30,10 @@ If your business is paying too much for hosting, software subscriptions, or main
   - Mailchimp audience cleanup and cost reduction
   - Reducing admin overhead and technical debt
   - Website Development & Cloud Infrastructure
-- **Building modern, responsive websites using React.js**
+- **Responsive website design using React.js**
+  - Building modern website for mobile and desktop
   - Migrating outdated WordPress websites to modern web architectures
-  - DNS, nameserver migration, and infrastructure management
-  - Reducing website hosting costs and ongoing infrastructure expenses
-  - Creating mobile-friendly websites with simpler, more cost-effective maintenance
+  - DNS, nameserver migration, and infrastructure management 
 - **OpenClaw setup**
   - Safely deploy OpenClaw in Oracle Cloud
   - Turn OpenClaw into practical workkflows that reduce repetitive work
@@ -65,6 +64,8 @@ I solve infrastructure and operations issues by writing targeted code and automa
 - Helped small teams clean up years of accumulated Google Workspace sprawl
 - Modernized a local animal rescue's website by replacing WordPress with a responsive React.js website.
 - Migrated website DNS and nameservers to Cloudflare, helping reduce annual website ownership costs from $420+ to approximately $25/year in domain registration costs.
+- See my work: old site: https://web.archive.org/web/20260722141137/https://secondchancedogrescue.org/
+- See my work: new site: secondchancedogrescue.org
 
 ---
 
