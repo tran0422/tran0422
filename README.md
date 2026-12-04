@@ -1,17 +1,22 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Tai〽️
 =============================================================================================================================
 
-I help small businesses and nonprofits get their system organized, save time, and run smoothly.
+I help small businesses and nonprofits reduce technology costs, simplify their systems, and make better use of modern technology.
 
-I've helped organizations reduce email delivery issues, automate repetitive workflows, organize shared drives, and design clean, easy-to-use websites, and deploy cloud-based systems that enable smarter, automated decision-making.
+From reducing website hosting expenses and eliminating unnecessary software costs to automating workflows, improving email deliverability, and modernizing outdated websites, I help organizations get more value from their technology without overspending.
 
-If your team is struggling with messy systems, inefficient processes, or outdated websites, let's connect and simplify things together 👇
+If your business is paying too much for hosting, software subscriptions, or maintaining outdated systems, let's connect and find a smarter, more cost-effective solution 👇
 
 * 🌍  San Diego, CA
 * ✉️  [taitran@sandiego.edu](mailto:taitran@sandiego.edu)
 
 ## What I Help With
 
+- **Web Presence Cost Optimization**
+  - Reviewing website hosting, SSL certificate, domain, and recurring service expenses
+  - Identifying unnecessary subscriptions and overpriced services
+  - Finding more cost-effective infrastructure and hosting alternatives
+  - Reducing ongoing website and technology ownership costs
 - **Email deliverability & compliance**
   - SPF, DKIM, DMARC setup and enforcement
   - Fixing spam issues and broken unsubscribe flows
@@ -24,6 +29,12 @@ If your team is struggling with messy systems, inefficient processes, or outdate
 - **SaaS & operational cleanup**
   - Mailchimp audience cleanup and cost reduction
   - Reducing admin overhead and technical debt
+  - Website Development & Cloud Infrastructure
+- **Building modern, responsive websites using React.js**
+  - Migrating outdated WordPress websites to modern web architectures
+  - DNS, nameserver migration, and infrastructure management
+  - Reducing website hosting costs and ongoing infrastructure expenses
+  - Creating mobile-friendly websites with simpler, more cost-effective maintenance
 - **OpenClaw setup**
   - Safely deploy OpenClaw in Oracle Cloud
   - Turn OpenClaw into practical workkflows that reduce repetitive work
@@ -37,6 +48,8 @@ I solve infrastructure and operations issues by writing targeted code and automa
 
 - **Google Apps Script** for workflows, notifications, and integrations
 - **JavaScript & Python** for tooling and automation
+- **React.js** for building modern, interactive web applications
+- **Tailwind CSS, HTML & CSS** for responsive, mobile-friendly, user-friendly website design
 - **API integrations** (Google Workspace, Mailchimp, etc.)
 - **Agentic AI** (OpenClaw)
 
@@ -50,6 +63,8 @@ I solve infrastructure and operations issues by writing targeted code and automa
 - Built Google Forms + Apps Script automation to email PDFs to Google Groups
 - Re-architected Google Shared Drives and permissions for clarity and security
 - Helped small teams clean up years of accumulated Google Workspace sprawl
+- Modernized a local animal rescue's website by replacing WordPress with a responsive React.js website.
+- Migrated website DNS and nameservers to Cloudflare, helping reduce annual website ownership costs from $420+ to approximately $25/year in domain registration costs.
 
 ---
 
