@@ -87,6 +87,10 @@ I solve infrastructure and operations issues by writing targeted code and automa
 
 ### SaaS
 Google Workspace, Mailchimp
+<p align="left">
+  <a href="https://openclaw.ai/" target="_blank" rel="noreferrer"><img src="https://openclaws.io/apple-touch-icon.png" width="36" height="36" alt="OpenClaw" /></a>
+  <a href="https://mailchimp.com/" target="_blank" rel="noreferrer"><img src="https://mailchimp.com/release/plums/3a3e92cfc284c7bc.ico" width="36" height="36" alt="OpenCode" /></a>
+</p>
 
 ### Socials
 
