@@ -65,7 +65,7 @@ I solve infrastructure and operations issues by writing targeted code and automa
 - Modernized a local animal rescue's website by replacing WordPress with a responsive React.js website.
 - Migrated website DNS and nameservers to Cloudflare, helping reduce annual website ownership costs from $420+ to approximately $25/year in domain registration costs.
 - See my work: old site: https://web.archive.org/web/20260722141137/https://secondchancedogrescue.org/
-- See my work: new site: secondchancedogrescue.org
+- See my work: new site: https://secondchancedogrescue.org
 
 ---
 
