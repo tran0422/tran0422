@@ -50,7 +50,7 @@ I solve infrastructure and operations issues by writing targeted code and automa
 - **React.js** for building modern, interactive web applications
 - **Tailwind CSS, HTML & CSS** for responsive, mobile-friendly, user-friendly website design
 - **API integrations** (Google Workspace, Mailchimp, etc.)
-- **Agentic AI** (OpenClaw)
+- **Agentic AI** (OpenClaw, OpenCode)
 
 ---
 
