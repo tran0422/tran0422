@@ -83,10 +83,6 @@ I solve infrastructure and operations issues by writing targeted code and automa
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
   <a href="https://openclaw.ai/" target="_blank" rel="noreferrer"><img src="https://openclaws.io/apple-touch-icon.png" width="36" height="36" alt="OpenClaw" /></a>
   <a href="https://opencode.ai/" target="_blank" rel="noreferrer"><img src="https://opencode.ai/brand/files/opencode-logo-dark.svg" width="36" height="36" alt="OpenCode" /></a>
-</p>
-
-### SaaS
-<p align="left">
   <a href="https://workspace.google.com/" target="_blank" rel="noreferrer"><img src="https://support.google.com/favicon.png" width="36" height="36" alt="OpenClaw" /></a>
   <a href="https://mailchimp.com/" target="_blank" rel="noreferrer"><img src="https://mailchimp.com/release/plums/3a3e92cfc284c7bc.ico" width="36" height="36" alt="OpenCode" /></a>
 </p>
