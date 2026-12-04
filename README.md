@@ -34,8 +34,8 @@ If your business is paying too much for hosting, software subscriptions, or main
   - Building modern website for mobile and desktop
   - Migrating outdated WordPress websites to modern web architectures
   - DNS, nameserver migration, and infrastructure management 
-- **OpenClaw setup**
-  - Safely deploy OpenClaw in Oracle Cloud
+- **OpenClaw and OpenCode setup**
+  - Safely deploy OpenClaw and OpenCode in Oracle Cloud
   - Turn OpenClaw into practical workkflows that reduce repetitive work
   - Ensure reliable, safe, and well taught agent
 
